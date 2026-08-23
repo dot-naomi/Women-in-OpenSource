@@ -20,6 +20,7 @@ Women who started the project from scratch
 10. [Audrey Feldroy](https://github.com/audreyr), created [Cookiecutter](https://github.com/cookiecutter/cookiecutter)
 11. [Hannah Wolfe](https://github.com/ErisDS), co-founder of [Ghost](https://github.com/TryGhost/Ghost)
 12. [Susmitha Kodamarthi](https://github.com/skodamarthi), co-created [user-data-for-fraud-prevention](https://github.com/intuit/user-data-for-fraud-prevention)
+13. [dot-naomi](https://github.com/dot-naomi), created [gossip-girl](https://github.com/dot-naomi/gossip-girl) and [program-plan](https://github.com/dot-naomi/program-plan)
 
 
 # Maintainers
